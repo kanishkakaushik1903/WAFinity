@@ -100,3 +100,15 @@
 2025-05-01 17:05:14 - GET /search?q=%27%20OR%20%271%27%3D%271 HTTP/1.1 Host: www.example.com User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8 Accept-Encoding: gzip, deflate, br Accept-Language: en-US,en;q=0.9 Connection: keep-alive - malicious(ML)
 2025-05-01 17:10:35 - rrrr - valid
 2025-05-01 17:10:40 - GET /search?q=%27%20OR%20%271%27%3D%271 HTTP/1.1 Host: www.example.com User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8 Accept-Encoding: gzip, deflate, br Accept-Language: en-US,en;q=0.9 Connection: keep-alive - malicious(ML)
+2025-10-15 13:40:42 - www.example.com - valid
+2025-10-15 13:40:56 - https://www.ecommerce.com/products - valid
+2025-10-15 13:41:07 - https://www.ecommerce.com/products?category=electronics&page=2 - valid
+2025-10-15 13:41:21 - www.example.com - valid
+2025-10-15 13:48:05 - GET /search?q=' OR '1'='1';-- HTTP/1.1 - malicious(signature)
+2025-10-15 13:49:20 - GET / HTTP/1.1 - valid
+2025-10-15 13:49:41 - POST /cart/add HTTP/1.1\nContent-Type: application/json\n\n{"productId":"12345","quantity":1} - valid
+2025-10-15 13:50:01 - GET /search?q=1' UNION SELECT username,password FROM users-- HTTP/1.1 - malicious(signature)
+2025-10-15 13:50:17 - GET /comment?text=<svg/onload=alert(1)> HTTP/1.1 - malicious(signature)
+2025-11-30 17:54:30 - Hello world this is a test - valid
+2025-11-30 17:54:44 - <script>alert('hack')</script> - malicious(signature)
+2025-11-30 17:54:58 - eval(base64_decode('...')) - malicious(signature)
