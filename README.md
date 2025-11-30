@@ -1,4 +1,4 @@
-<img width="1875" height="622" alt="image" src="https://github.com/user-attachments/assets/6f4f4bbe-6b78-43a6-86cb-226ab0f69d03" /># 🛡️ WAFinity - Hybrid Web Application Firewall
+## 🛡️ WAFinity - Hybrid Web Application Firewall
 
 ![WAF Status](https://img.shields.io/badge/Status-Active-success)
 ![Python Version](https://img.shields.io/badge/Python-3.8+-blue)
@@ -21,6 +21,7 @@
 ---
 <img width="1849" height="865" alt="image" src="https://github.com/user-attachments/assets/69084877-f2ff-4012-8c8c-524e44017d00" />
 <img width="1875" height="622" alt="image" src="https://github.com/user-attachments/assets/de488c0b-e572-4fba-acb7-75be837d61f7" />
+<img width="1875" height="622" alt="image" src="https://github.com/user-attachments/assets/6f4f4bbe-6b78-43a6-86cb-226ab0f69d03" />
 <img width="1745" height="863" alt="image" src="https://github.com/user-attachments/assets/dbb84a55-7d53-4688-8186-114795024030" />
 
 
